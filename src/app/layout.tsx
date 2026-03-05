@@ -15,7 +15,7 @@ const body = Noto_Sans_Thai({
 });
 
 export const metadata: Metadata = {
-  title: "Prototype Template",
+  title: "Rapid Prototype Template",
   description: "Reusable responsive web app starter for fast prototyping"
 };
 

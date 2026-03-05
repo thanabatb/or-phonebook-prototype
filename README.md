@@ -1,4 +1,4 @@
-# Prototype Web App Template
+# Rapid Prototype Template
 
 Reusable template for rapid web app prototyping with mock data and realistic UI flows.
 
